@@ -1,0 +1,44 @@
+{
+  "term": "Spring",
+  "year": "2007",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Health and Medicine",
+      "Physical Education and Recreation"
+    ]
+  ],
+  "legacy_uid": "8fff3b4b-9dc3-3a76-df2e-8e123888d8bc",
+  "instructors": {
+    "content": [
+      "6df729b4-dc3f-b2b6-0242-74ea0f0db631"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "1342b186-752a-55dc-2c03-f810447aeac1",
+    "website": "pe-810-sailing-spring-2007"
+  },
+  "course_title": "Sailing",
+  "hide_download": true,
+  "course_description": "The purpose of this class is to tell you something about our Tech Dinghy and how to sail it. This OCW site is arranged as a series of skills, explained both with lecture notes and videos. Please do not think of these skill checks as tests, but instead, as measures of your understanding of our sport. We don't expect perfection from our beginners, but only that our members be able to safely handle the boats and themselves on the Charles. For those who wish it, there will be much more that can be learned about other boats and other waters, but what can be learned here will provide the basis to build on. For more detail, a text on sailing the Tech Dinghy is provided in the readings section.\n",
+  "department_numbers": [
+    "PE"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "PE.810",
+  "course_image_thumbnail": {
+    "content": "7945e209-5712-76fc-70e6-7455a7622914",
+    "website": "pe-810-sailing-spring-2007"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [
+    "Demonstration Videos"
+  ],
+  "site_uid": "f2025c95-84d3-415f-8144-1da6bb0e1562",
+  "site_short_id": "pe.810-spring-2007",
+  "site_url_path": "courses/pe-810-sailing-spring-2007",
+  "title": "Course Metadata"
+}
